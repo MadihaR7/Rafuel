@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "291576342975",
+    "project_id": "rafuel",
+    "storage_bucket": "rafuel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:291576342975:android:2a14fa100bf6ecaefa990a",
+        "android_client_info": {
+          "package_name": "com.example.rafuel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtYo4th54F2il1w8OPktxryE21En6DeAQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
